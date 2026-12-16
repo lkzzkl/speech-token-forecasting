@@ -1,0 +1,7 @@
+﻿codec,method,project_native_frame_ms,project_block_ms,project_score_window_ms,project_valid_n,project_stoi,project_pesq_wb,project_dnsmos_ovrl,paper_frame_ms,paper_stoi,paper_pesq,paper_dnsmos,paper_source,comparability
+encodec,transformer,13.333333333333334,200,2000,223,0.18480195777693872,1.0578446447047418,1.5261854238313508,20,0.616,2.923,3.416,https://pmc.ncbi.nlm.nih.gov/articles/PMC13290275/#T4,"descriptive only: different horizon, scored region and metric settings"
+encodec,repeat_last,13.333333333333334,200,2000,223,0.18547903737598898,1.069693634862857,1.8281773404912587,,,,,,no corresponding Table 4 row
+encodec,oracle,13.333333333333334,200,2000,223,0.895718378450115,2.503368432211769,2.2064370260184263,20,0.845,3.22,3.647,https://pmc.ncbi.nlm.nih.gov/articles/PMC13290275/#T4,"descriptive only: different horizon, scored region and metric settings"
+facodec,transformer,12.5,200,2000,223,0.1577610150980182,1.052659783128131,2.0993984932261958,12.5,0.849,3.221,3.558,https://pmc.ncbi.nlm.nih.gov/articles/PMC13290275/#T4,"descriptive only: different horizon, scored region and metric settings"
+facodec,repeat_last,12.5,200,2000,223,0.19416333076790315,1.091507264316884,2.0908992256879073,,,,,,no corresponding Table 4 row
+facodec,oracle,12.5,200,2000,223,0.8841786018048642,2.266973126094972,2.6107016005411463,12.5,0.889,3.42,3.659,https://pmc.ncbi.nlm.nih.gov/articles/PMC13290275/#T4,"descriptive only: different horizon, scored region and metric settings"

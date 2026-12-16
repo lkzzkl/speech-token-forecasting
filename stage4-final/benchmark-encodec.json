@@ -1,0 +1,56 @@
+{
+  "device": "cuda",
+  "torch": "2.6.0+cu124",
+  "threads": 4,
+  "codec": {
+    "codec": "encodec",
+    "native_rate": 24000,
+    "hop": 320,
+    "frames_per_second": 75.0,
+    "codebooks": 8
+  },
+  "codec_pilot_clips": 12,
+  "codec_seconds": 1.450213199997961,
+  "codec_audio_seconds_per_sec": 9.929574492923003,
+  "trials": [
+    {
+      "width": 96,
+      "layers": 2,
+      "batch_size": 2,
+      "model_parameters": 491680,
+      "steps": 8,
+      "seconds": 0.05291170000418788,
+      "updates_per_sec": 151.195293278553,
+      "tokens_per_sec": 217721.2223211163,
+      "audio_seconds_per_sec": 362.8687038685272,
+      "cpu_peak_working_set_mib": 1240.0,
+      "cuda_peak_allocated_mib": 58.6279296875
+    },
+    {
+      "width": 96,
+      "layers": 2,
+      "batch_size": 4,
+      "model_parameters": 491680,
+      "steps": 8,
+      "seconds": 0.07535910000297008,
+      "updates_per_sec": 106.15838033740718,
+      "tokens_per_sec": 305736.13537173264,
+      "audio_seconds_per_sec": 509.56022561955444,
+      "cpu_peak_working_set_mib": 1240.03515625,
+      "cuda_peak_allocated_mib": 94.783203125
+    },
+    {
+      "width": 128,
+      "layers": 2,
+      "batch_size": 4,
+      "model_parameters": 753536,
+      "steps": 8,
+      "seconds": 0.06573270000080811,
+      "updates_per_sec": 121.70502656823238,
+      "tokens_per_sec": 350510.47651650925,
+      "audio_seconds_per_sec": 584.1841275275154,
+      "cpu_peak_working_set_mib": 1240.03515625,
+      "cuda_peak_allocated_mib": 110.599609375
+    }
+  ]
+}

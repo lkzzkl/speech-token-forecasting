@@ -1,0 +1,202 @@
+{
+  "candidate_score_blocks": [
+    5,
+    10
+  ],
+  "strategies": {
+    "greedy": {
+      "top_k": 1,
+      "temperature": 1.0
+    },
+    "top8": {
+      "top_k": 8,
+      "temperature": 0.85
+    }
+  },
+  "rows": [
+    {
+      "utterance_id": "053c010e",
+      "path": "si_dt_05/053/053c010e.wav",
+      "pcm_sha256": "1f5f1b76e99402f4db3a6acc4aeab91cce3159fa8bc01f8d02e51401e8d8972d",
+      "rate": 16000,
+      "context_samples": 16000,
+      "target_samples": 3200,
+      "target_starts": [
+        16000,
+        19200,
+        22400,
+        25600,
+        28800,
+        32000,
+        35200,
+        38400,
+        41600,
+        44800
+      ],
+      "score_start": 16000,
+      "score_stop": 48000,
+      "sampling_seed": 3070247018080748616
+    },
+    {
+      "utterance_id": "050a0510",
+      "path": "si_dt_05/050/050a0510.wav",
+      "pcm_sha256": "2147bae2ed80ca9513300c413d129290e824f8b6c10a5b2707101c410fa54368",
+      "rate": 16000,
+      "context_samples": 16000,
+      "target_samples": 3200,
+      "target_starts": [
+        32000,
+        35200,
+        38400,
+        41600,
+        44800,
+        48000,
+        51200,
+        54400,
+        57600,
+        60800
+      ],
+      "score_start": 32000,
+      "score_stop": 64000,
+      "sampling_seed": 9084394185617579565
+    },
+    {
+      "utterance_id": "050o020h",
+      "path": "si_dt_05/050/050o020h.wav",
+      "pcm_sha256": "9afbd9b5a1ffbf2c6dc488155fb801241c96708dba24a77198df292e7c3eed21",
+      "rate": 16000,
+      "context_samples": 16000,
+      "target_samples": 3200,
+      "target_starts": [
+        54400,
+        57600,
+        60800,
+        64000,
+        67200,
+        70400,
+        73600,
+        76800,
+        80000,
+        83200
+      ],
+      "score_start": 54400,
+      "score_stop": 86400,
+      "sampling_seed": 5108609274314120764
+    },
+    {
+      "utterance_id": "421o030d",
+      "path": "si_dt_05/421/421o030d.wav",
+      "pcm_sha256": "b1c139292ebee4278981a78a001f009244cc296dde9c2e2cb86ce4d1b1af8435",
+      "rate": 16000,
+      "context_samples": 16000,
+      "target_samples": 3200,
+      "target_starts": [
+        48000,
+        51200,
+        54400,
+        57600,
+        60800,
+        64000,
+        67200,
+        70400,
+        73600,
+        76800
+      ],
+      "score_start": 48000,
+      "score_stop": 80000,
+      "sampling_seed": 2551746992406960585
+    },
+    {
+      "utterance_id": "421o030i",
+      "path": "si_dt_05/421/421o030i.wav",
+      "pcm_sha256": "a5b2b5704dd7a201037613aae25aed70169aac8a39b7dcddc35c1b063c271001",
+      "rate": 16000,
+      "context_samples": 16000,
+      "target_samples": 3200,
+      "target_starts": [
+        16000,
+        19200,
+        22400,
+        25600,
+        28800,
+        32000,
+        35200,
+        38400,
+        41600,
+        44800
+      ],
+      "score_start": 16000,
+      "score_stop": 48000,
+      "sampling_seed": 6304288606397200797
+    },
+    {
+      "utterance_id": "423o030x",
+      "path": "si_dt_05/423/423o030x.wav",
+      "pcm_sha256": "cd7ed344447107cf6e61e616880199545d9db781987a44c0e9db0b50d3b14e51",
+      "rate": 16000,
+      "context_samples": 16000,
+      "target_samples": 3200,
+      "target_starts": [
+        41600,
+        44800,
+        48000,
+        51200,
+        54400,
+        57600,
+        60800,
+        64000,
+        67200,
+        70400
+      ],
+      "score_start": 41600,
+      "score_stop": 73600,
+      "sampling_seed": 2251172424173105388
+    },
+    {
+      "utterance_id": "053c010n",
+      "path": "si_dt_05/053/053c010n.wav",
+      "pcm_sha256": "1be217e9997b2ed66982bcd647bbd8bf91475d5b1cbeac292857bddfb35ead7d",
+      "rate": 16000,
+      "context_samples": 16000,
+      "target_samples": 3200,
+      "target_starts": [
+        67200,
+        70400,
+        73600,
+        76800,
+        80000,
+        83200,
+        86400,
+        89600,
+        92800,
+        96000
+      ],
+      "score_start": 67200,
+      "score_stop": 99200,
+      "sampling_seed": 5320966279282901822
+    },
+    {
+      "utterance_id": "050c010y",
+      "path": "si_dt_05/050/050c010y.wav",
+      "pcm_sha256": "00929aeef320b52af7bb534843588c6af28bba2cbe39e9f8fd49244deb5989bd",
+      "rate": 16000,
+      "context_samples": 16000,
+      "target_samples": 3200,
+      "target_starts": [
+        86400,
+        89600,
+        92800,
+        96000,
+        99200,
+        102400,
+        105600,
+        108800,
+        112000,
+        115200
+      ],
+      "score_start": 86400,
+      "score_stop": 118400,
+      "sampling_seed": 6756302384629125734
+    }
+  ]
+}

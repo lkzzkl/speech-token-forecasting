@@ -1,0 +1,64 @@
+{
+  "codec": {
+    "codec": "encodec",
+    "native_rate": 24000,
+    "hop": 320,
+    "frames_per_second": 75.0,
+    "codebooks": 8
+  },
+  "model": {
+    "codebooks": 8,
+    "max_tokens": 720,
+    "width": 96,
+    "heads": 4,
+    "layers": 2,
+    "factorized_embedding": true
+  },
+  "parameters": 491680,
+  "plan_hash": "09944a433307a18406c30b8c7d09cc06875918b781ae0b67823a8724e5005033",
+  "run_hash": "fc9c484fec93cc2ce32e6a370011a6e8f168258493eab3bb1ce81c9e766fabb3",
+  "torch": "2.6.0+cu124",
+  "device": "cuda",
+  "training_clips": 12776,
+  "validation_clips": 96,
+  "source_audio_seconds": 15331.2,
+  "steps": 6388,
+  "budgeted_steps": 6388,
+  "batch_size": 4,
+  "effective_train_audio_seconds": 30662.4,
+  "tokens_per_step": 2880,
+  "seen_train_tokens": 18397440,
+  "elapsed_training_seconds": 47.19566610000038,
+  "codec_cache_seconds": 41.01425879999442,
+  "codec_cache_device": "cuda",
+  "codec_cache_peak_cuda_mib": 239.38232421875,
+  "checkpoints": [
+    {
+      "step": 1597,
+      "path": "step-1597.pt",
+      "validation_suffix_ce": 4.848556786775589
+    },
+    {
+      "step": 3194,
+      "path": "step-3194.pt",
+      "validation_suffix_ce": 4.696613887945811
+    },
+    {
+      "step": 4791,
+      "path": "step-4791.pt",
+      "validation_suffix_ce": 4.655455430348714
+    },
+    {
+      "step": 6388,
+      "path": "step-6388.pt",
+      "validation_suffix_ce": 4.606914967298508
+    }
+  ],
+  "selected": {
+    "step": 6388,
+    "path": "step-6388.pt",
+    "validation_suffix_ce": 4.606914967298508
+  },
+  "cpu_peak_working_set_mib": 1201.9921875,
+  "cuda_peak_allocated_mib": 94.564453125
+}

@@ -1,0 +1,18 @@
+{
+  "device": "cuda",
+  "threads": 4,
+  "width": 96,
+  "layers": 2,
+  "batch_size": 4,
+  "epochs": 2,
+  "learning_rate": 0.001,
+  "checkpoint_interval": 1597,
+  "train_unique_clips": 12776,
+  "validation_ce_clips": 96,
+  "waveform_samples_per_clip": 19200,
+  "audio_sampling": "seeded ranking, one fixed 1.2 s crop per utterance",
+  "planned_test_render_budget_seconds": 300,
+  "codec_cache_device": "cuda",
+  "train_length_eligible": 12776,
+  "sampling_budget_reason": "CUDA cache and training pilots supported all clips eligible for a matched full batch"
+}

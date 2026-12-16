@@ -1,0 +1,64 @@
+{
+  "validation_plan_sha256": "b5af644cdbce25ae3caa83949cddc094ef277b0caa3f19e5d119afb5cff1d697",
+  "validation_scores_sha256": "deebb413b9b19f5625ee0d47b8369c7dfac4c92bea390cc2adf842a511e266a9",
+  "metric_settings": {
+    "sample_rate": 16000,
+    "stoi_extended": false,
+    "pesq_mode": "wb",
+    "dnsmos_window_samples": 144160,
+    "dnsmos_short_audio": "repeat",
+    "dnsmos_primary": "OVRL",
+    "dnsmos_outputs": [
+      "SIG",
+      "BAK",
+      "OVRL"
+    ],
+    "versions": {
+      "pystoi": "0.4.1",
+      "pesq": "0.0.4",
+      "onnxruntime": "1.19.2"
+    }
+  },
+  "score_blocks": 10,
+  "strategy": "greedy",
+  "strategy_validation_means": {
+    "greedy": {
+      "stoi": 0.15239681568621452,
+      "pesq": 1.051811322569847
+    },
+    "top8": {
+      "stoi": 0.12853812116258082,
+      "pesq": 1.0542306452989578
+    }
+  },
+  "window_selection_rule": "most complete pairs, then longer window",
+  "strategy_selection_rule": "highest shared-cohort STOI pooled across codecs, then PESQ",
+  "conservative_render_seconds_per_paired_utterance": 1.341930999988108,
+  "checkpoints": {
+    "encodec": {
+      "step": 6388,
+      "sha256": "f867f4bc8c94b2c1501d605dfa5912102637c7bf61f46be342e89ef32551f89c",
+      "path": "encodec\\step-6388.pt"
+    },
+    "facodec": {
+      "step": 6388,
+      "sha256": "173d4a6a6ad4b3f6ad8bf04955dadfa6eaf2cf409e785f7aae35489155d39880",
+      "path": "facodec\\step-6388.pt"
+    }
+  },
+  "execution": {
+    "model_device": "cuda",
+    "codec_device": "cuda",
+    "torch": "2.6.0+cu124"
+  },
+  "common_valid_ids": [
+    "050a0510",
+    "050c010y",
+    "050o020h",
+    "053c010e",
+    "053c010n",
+    "421o030d",
+    "421o030i",
+    "423o030x"
+  ]
+}

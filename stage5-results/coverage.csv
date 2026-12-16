@@ -1,0 +1,5 @@
+﻿unit,status,count,reason
+utterance,excluded,7,shorter than 3 s
+utterance,excluded,421,outside locked 300 s render budget
+utterance,included,223,complete paired metrics
+codec-method row,failed,0,none

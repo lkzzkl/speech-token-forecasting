@@ -1,0 +1,1697 @@
+{
+  "plan_sha256": "b5af644cdbce25ae3caa83949cddc094ef277b0caa3f19e5d119afb5cff1d697",
+  "metric_settings": {
+    "sample_rate": 16000,
+    "stoi_extended": false,
+    "pesq_mode": "wb",
+    "dnsmos_window_samples": 144160,
+    "dnsmos_short_audio": "repeat",
+    "dnsmos_primary": "OVRL",
+    "dnsmos_outputs": [
+      "SIG",
+      "BAK",
+      "OVRL"
+    ],
+    "versions": {
+      "pystoi": "0.4.1",
+      "pesq": "0.0.4",
+      "onnxruntime": "1.19.2"
+    }
+  },
+  "candidates": [
+    {
+      "score_blocks": 5,
+      "common_valid_ids": [
+        "050a0510",
+        "050c010y",
+        "050o020h",
+        "053c010e",
+        "053c010n",
+        "421o030d",
+        "421o030i",
+        "423o030x"
+      ],
+      "summary": [
+        {
+          "codec": "encodec",
+          "method": "greedy",
+          "n": 8,
+          "stoi": 0.17421211915542065,
+          "pesq": 1.0455786883831024,
+          "dnsmos_ovrl": 1.368741772828661
+        },
+        {
+          "codec": "encodec",
+          "method": "top8",
+          "n": 8,
+          "stoi": 0.15305097513047017,
+          "pesq": 1.0359873175621033,
+          "dnsmos_ovrl": 1.3323647191997205
+        },
+        {
+          "codec": "facodec",
+          "method": "greedy",
+          "n": 8,
+          "stoi": 0.17370619205160992,
+          "pesq": 1.045643612742424,
+          "dnsmos_ovrl": 1.504286044835317
+        },
+        {
+          "codec": "facodec",
+          "method": "top8",
+          "n": 8,
+          "stoi": 0.11391060315949245,
+          "pesq": 1.041012242436409,
+          "dnsmos_ovrl": 1.384509808468222
+        }
+      ],
+      "rows": [
+        {
+          "id": "053c010e",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "e464d0dbe60438e098a36f31f1b1f2ac0ffd47d3c98aafa36ffa5434436d416e",
+          "prediction_wav_sha256": "cc23481fca8a844faca670194633a2791718ccca5cc870fc8eb76a98b7131d1f",
+          "stoi": {
+            "status": "passed",
+            "result": 0.28193301782968144
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0321565866470337
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.5430497672950434,
+              "BAK": 2.650115714401886,
+              "OVRL": 1.482039942946109
+            }
+          }
+        },
+        {
+          "id": "053c010e",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "e464d0dbe60438e098a36f31f1b1f2ac0ffd47d3c98aafa36ffa5434436d416e",
+          "prediction_wav_sha256": "45dc5b6fd2dbc3f495aa6d68714c8b7a9f944687c2b2d0c991a67177868356ba",
+          "stoi": {
+            "status": "passed",
+            "result": 0.2678321600006327
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0464528799057007
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.068615283406811,
+              "BAK": 3.4168680837057943,
+              "OVRL": 1.809596759759428
+            }
+          }
+        },
+        {
+          "id": "053c010e",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "e464d0dbe60438e098a36f31f1b1f2ac0ffd47d3c98aafa36ffa5434436d416e",
+          "prediction_wav_sha256": "ce230dbb9c31378cad10e43588cd2ed54f5e35a625c5e4dcc5d85e875e217357",
+          "stoi": {
+            "status": "passed",
+            "result": 0.24956085581396117
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0308644771575928
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.561088288863858,
+              "BAK": 3.791390670545063,
+              "OVRL": 2.0546864862562857
+            }
+          }
+        },
+        {
+          "id": "053c010e",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "e464d0dbe60438e098a36f31f1b1f2ac0ffd47d3c98aafa36ffa5434436d416e",
+          "prediction_wav_sha256": "2d8572dbb8d6fde1fb5aff7616d95fa75da00309d12e1252ef337764e58400cc",
+          "stoi": {
+            "status": "passed",
+            "result": 0.17289463067650218
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0399093627929688
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.6066176707688102,
+              "BAK": 1.4885580096902762,
+              "OVRL": 1.272061121921501
+            }
+          }
+        },
+        {
+          "id": "050a0510",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "39636c692be545e2d9f9411876333b6723e26300649701f4d7a1fa016c76fcec",
+          "prediction_wav_sha256": "baeef41be21e5714f52cba8b73222428422f852534ed952c8cef4bfe79a67668",
+          "stoi": {
+            "status": "passed",
+            "result": 0.20330210053423248
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0572948455810547
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.1342087894688646,
+              "BAK": 1.2536112997575655,
+              "OVRL": 1.071548148066006
+            }
+          }
+        },
+        {
+          "id": "050a0510",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "39636c692be545e2d9f9411876333b6723e26300649701f4d7a1fa016c76fcec",
+          "prediction_wav_sha256": "1e146099c85d84084366da6609530fc0563a8e0d17cf079b30348f6ef8920070",
+          "stoi": {
+            "status": "passed",
+            "result": 0.09199734122364911
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0466711521148682
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.2090655797030576,
+              "BAK": 1.2522346617802995,
+              "OVRL": 1.144195862889057
+            }
+          }
+        },
+        {
+          "id": "050a0510",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "39636c692be545e2d9f9411876333b6723e26300649701f4d7a1fa016c76fcec",
+          "prediction_wav_sha256": "811b6e37fe14f28f6374746d89b868ddc0172bffae60d8205646df945fc6f003",
+          "stoi": {
+            "status": "passed",
+            "result": 0.21321306057422543
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0542272329330444
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.2241473593403445,
+              "BAK": 1.2596205071877824,
+              "OVRL": 1.1715306506663032
+            }
+          }
+        },
+        {
+          "id": "050a0510",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "39636c692be545e2d9f9411876333b6723e26300649701f4d7a1fa016c76fcec",
+          "prediction_wav_sha256": "b2c69ecdc82fcdb0c3701d5664d9190c4eedb350f632f3a2e8e41ef084708653",
+          "stoi": {
+            "status": "passed",
+            "result": -0.07633600508075705
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0431305170059204
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.4201532794537866,
+              "BAK": 1.3232018736653928,
+              "OVRL": 1.225901707593198
+            }
+          }
+        },
+        {
+          "id": "050o020h",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "bd088f2b6b12aad342e503d702071a431e0407bb35d819ad178e416844e2bb93",
+          "prediction_wav_sha256": "0b39a529055dbb1579b232f3f0cb34e2bb4e40990538bae0dc58248849496b27",
+          "stoi": {
+            "status": "passed",
+            "result": 0.09493851825724195
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0578871965408325
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.2715068559109404,
+              "BAK": 1.165918248568461,
+              "OVRL": 1.115158503620804
+            }
+          }
+        },
+        {
+          "id": "050o020h",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "bd088f2b6b12aad342e503d702071a431e0407bb35d819ad178e416844e2bb93",
+          "prediction_wav_sha256": "aef88dfb2446ab4fba28775b7622912eadea4fa3933c0de8badd9b4843817f2b",
+          "stoi": {
+            "status": "passed",
+            "result": 0.0915608340000859
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0266953706741333
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.449443105163952,
+              "BAK": 2.027327831758722,
+              "OVRL": 1.3613279284157298
+            }
+          }
+        },
+        {
+          "id": "050o020h",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "bd088f2b6b12aad342e503d702071a431e0407bb35d819ad178e416844e2bb93",
+          "prediction_wav_sha256": "5fa1dd6204f5509a02e486dffabe13f13ac5f51f67e7784508049422da2d9cf4",
+          "stoi": {
+            "status": "passed",
+            "result": 0.021570538829155363
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0286407470703125
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.1872847792069974,
+              "BAK": 1.3355244907373465,
+              "OVRL": 1.1387491778277805
+            }
+          }
+        },
+        {
+          "id": "050o020h",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "bd088f2b6b12aad342e503d702071a431e0407bb35d819ad178e416844e2bb93",
+          "prediction_wav_sha256": "d2240fc09beaa048a175b9a73847cefdb9e7da93d7eb387c0337d5c91bbe9728",
+          "stoi": {
+            "status": "passed",
+            "result": 0.02546630457633756
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.032727837562561
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.2058608876363264,
+              "BAK": 1.170075510822595,
+              "OVRL": 1.0977952021544761
+            }
+          }
+        },
+        {
+          "id": "421o030d",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "0f0edb7d5d51443f875129914cd803c36fd53b4ccdc4540f247130394be07693",
+          "prediction_wav_sha256": "6af32c4ac323bcee15b07d57a4f6f064b2215d9657212de27eadd887c41bf016",
+          "stoi": {
+            "status": "passed",
+            "result": 0.24303033229190094
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0384989976882935
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.8205714269270958,
+              "BAK": 2.041056980472792,
+              "OVRL": 1.3667859964235072
+            }
+          }
+        },
+        {
+          "id": "421o030d",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "0f0edb7d5d51443f875129914cd803c36fd53b4ccdc4540f247130394be07693",
+          "prediction_wav_sha256": "31abfb4d6024dd14e235a6c36f67a4c7d12e42d12ea349174ef0e5864bd607f1",
+          "stoi": {
+            "status": "passed",
+            "result": 0.07912999009625928
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0266951322555542
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.0193066835980247,
+              "BAK": 1.616057641655584,
+              "OVRL": 0.9741282464696732
+            }
+          }
+        },
+        {
+          "id": "421o030d",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "0f0edb7d5d51443f875129914cd803c36fd53b4ccdc4540f247130394be07693",
+          "prediction_wav_sha256": "627919864dc46b0dc44e4a528a7e19d2a48bbc2e543684c607d0b6748d767c96",
+          "stoi": {
+            "status": "passed",
+            "result": 0.11884975801840954
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0216968059539795
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.588602001790696,
+              "BAK": 2.8092994999585077,
+              "OVRL": 1.8915358814462626
+            }
+          }
+        },
+        {
+          "id": "421o030d",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "0f0edb7d5d51443f875129914cd803c36fd53b4ccdc4540f247130394be07693",
+          "prediction_wav_sha256": "f244be101c00111b81249c985a36df7e92c6b70ff05f4da4bea4e91305d2c273",
+          "stoi": {
+            "status": "passed",
+            "result": 0.28593501948329647
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.024105191230774
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 3.1320321632537436,
+              "BAK": 2.9682465842692354,
+              "OVRL": 2.3644943393529516
+            }
+          }
+        },
+        {
+          "id": "421o030i",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "c94b2b1b5a201ca85fbdcd0fe74ffcb0fa7ed45e4272f81e5dbb9ab7909fb4e6",
+          "prediction_wav_sha256": "b6d65eafa7b2243783d16e0033972fb8625633b314c7abdd194475aaff96392e",
+          "stoi": {
+            "status": "passed",
+            "result": -0.03575481833011786
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.032924771308899
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.897077800163944,
+              "BAK": 3.374842233231682,
+              "OVRL": 1.6319514564628552
+            }
+          }
+        },
+        {
+          "id": "421o030i",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "c94b2b1b5a201ca85fbdcd0fe74ffcb0fa7ed45e4272f81e5dbb9ab7909fb4e6",
+          "prediction_wav_sha256": "41d127f260c6e19c07e942e6eb759804534a4654448a95c1ad439f2c2bfb77b8",
+          "stoi": {
+            "status": "passed",
+            "result": 0.09870061742406083
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0217381715774536
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.0717181017816215,
+              "BAK": 1.1764406490145336,
+              "OVRL": 1.067237352038565
+            }
+          }
+        },
+        {
+          "id": "421o030i",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "c94b2b1b5a201ca85fbdcd0fe74ffcb0fa7ed45e4272f81e5dbb9ab7909fb4e6",
+          "prediction_wav_sha256": "9583696975a5d31b50d033c6f4d7fc1bc3f7df859f1f1edd6ecca2a08a758b58",
+          "stoi": {
+            "status": "passed",
+            "result": 0.1610635027970089
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0234038829803467
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.4602712632006736,
+              "BAK": 1.8645271896211242,
+              "OVRL": 1.3354194833440027
+            }
+          }
+        },
+        {
+          "id": "421o030i",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "c94b2b1b5a201ca85fbdcd0fe74ffcb0fa7ed45e4272f81e5dbb9ab7909fb4e6",
+          "prediction_wav_sha256": "607585719798efae6a44ee544e1dee8b59ae798edb6c2ea8da7062f862985c64",
+          "stoi": {
+            "status": "passed",
+            "result": 0.059017357699185105
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0218181610107422
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.0464867664703257,
+              "BAK": 1.25881419319271,
+              "OVRL": 1.0675585706394592
+            }
+          }
+        },
+        {
+          "id": "423o030x",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "d4920e504cdbde131f8c943a8e76d6d09b79b5a1f1cfe3f4d1e1d3a4ef5360d0",
+          "prediction_wav_sha256": "290dad6b1655d4d9a39341283c32515cb40a72535eead82b367a3b5c9ddfb432",
+          "stoi": {
+            "status": "passed",
+            "result": 0.2982489824528543
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0778617858886719
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.183050568042811,
+              "BAK": 1.1329687789218397,
+              "OVRL": 1.0833907190561887
+            }
+          }
+        },
+        {
+          "id": "423o030x",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "d4920e504cdbde131f8c943a8e76d6d09b79b5a1f1cfe3f4d1e1d3a4ef5360d0",
+          "prediction_wav_sha256": "35256949954eba6fe0811f6c2dc4ceb8edbb5237eb65228a02a0f4ca7a2d32fa",
+          "stoi": {
+            "status": "passed",
+            "result": 0.29259066252073834
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.048690915107727
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.80902984621275,
+              "BAK": 2.4200938349687746,
+              "OVRL": 1.4922196451337928
+            }
+          }
+        },
+        {
+          "id": "423o030x",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "d4920e504cdbde131f8c943a8e76d6d09b79b5a1f1cfe3f4d1e1d3a4ef5360d0",
+          "prediction_wav_sha256": "1fccec84d40dc45738574930887d2b8c0edcb3978531b060bccef3064dda2e39",
+          "stoi": {
+            "status": "passed",
+            "result": 0.215201342406104
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.145090103149414
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.287199268694426,
+              "BAK": 1.215634483358784,
+              "OVRL": 1.133872213095445
+            }
+          }
+        },
+        {
+          "id": "423o030x",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "d4920e504cdbde131f8c943a8e76d6d09b79b5a1f1cfe3f4d1e1d3a4ef5360d0",
+          "prediction_wav_sha256": "677e99153648fd231a6c7b914b3072f05d5afae8ad55714cffefd56a9d0f77b7",
+          "stoi": {
+            "status": "passed",
+            "result": 0.013908046655965385
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0938278436660767
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.4749412796543895,
+              "BAK": 1.192477975425362,
+              "OVRL": 1.2136770782369943
+            }
+          }
+        },
+        {
+          "id": "053c010n",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "db0e5d5f65fc8610f16ae9f068e038a432c8c9246373e4c492f6c023dce6d3d1",
+          "prediction_wav_sha256": "aefe93f818201a5a9e0ec252379ec78989092126517d50d693bf956513d1452e",
+          "stoi": {
+            "status": "passed",
+            "result": 0.20491052974589705
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0342785120010376
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.038150613316628,
+              "BAK": 3.21078796566731,
+              "OVRL": 1.7068122486191832
+            }
+          }
+        },
+        {
+          "id": "053c010n",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "db0e5d5f65fc8610f16ae9f068e038a432c8c9246373e4c492f6c023dce6d3d1",
+          "prediction_wav_sha256": "b1485bb6244c77871df2c255c2a48b2fe70c5964132967d67c74fecc7c6cb43f",
+          "stoi": {
+            "status": "passed",
+            "result": 0.2779365775072497
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.044377326965332
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.6384020640820653,
+              "BAK": 3.570525298463993,
+              "OVRL": 1.4590246005025862
+            }
+          }
+        },
+        {
+          "id": "053c010n",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "db0e5d5f65fc8610f16ae9f068e038a432c8c9246373e4c492f6c023dce6d3d1",
+          "prediction_wav_sha256": "6ef3155173cff848721cf0ce2e106af3678e3734e1b2e8daa08cebad66f167d1",
+          "stoi": {
+            "status": "passed",
+            "result": 0.26606507885409625
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0312527418136597
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.5088123304950534,
+              "BAK": 3.7642894519022994,
+              "OVRL": 2.018151829008484
+            }
+          }
+        },
+        {
+          "id": "053c010n",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "db0e5d5f65fc8610f16ae9f068e038a432c8c9246373e4c492f6c023dce6d3d1",
+          "prediction_wav_sha256": "e9ae6df873ceb534f14c9b454e3bd0053f7bc1c264f1d6ae4532471f55486b80",
+          "stoi": {
+            "status": "passed",
+            "result": 0.23000493558535906
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0377894639968872
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.241509663012021,
+              "BAK": 3.659732922629142,
+              "OVRL": 1.7265161118006118
+            }
+          }
+        },
+        {
+          "id": "050c010y",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "c1ad025f0b8b40b6ab9c9a1d0c0355833eb5d50cc7cdb4c33042dcce8142a3ac",
+          "prediction_wav_sha256": "6a3b75853984bade93faf5e17d9d7c18d202d1e5410680d7fda48384a39ef81f",
+          "stoi": {
+            "status": "passed",
+            "result": 0.10308829046167488
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0337268114089966
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.6962628669155757,
+              "BAK": 1.7913448835228116,
+              "OVRL": 1.4922471674346351
+            }
+          }
+        },
+        {
+          "id": "050c010y",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "c1ad025f0b8b40b6ab9c9a1d0c0355833eb5d50cc7cdb4c33042dcce8142a3ac",
+          "prediction_wav_sha256": "0637caec5958e63382c27b613f501e4d6338f6cf82e57fb8465e11ddf6ba1af1",
+          "stoi": {
+            "status": "passed",
+            "result": 0.024659618271085544
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0265775918960571
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.5698296887150054,
+              "BAK": 1.6770878024201112,
+              "OVRL": 1.351187358388932
+            }
+          }
+        },
+        {
+          "id": "050c010y",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 16000,
+          "reference_wav_sha256": "c1ad025f0b8b40b6ab9c9a1d0c0355833eb5d50cc7cdb4c33042dcce8142a3ac",
+          "prediction_wav_sha256": "20fb896c8492fae6f5e736a7aeb493ab314aac8357be7a85286e29d65874488f",
+          "stoi": {
+            "status": "passed",
+            "result": 0.14412539911991878
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0299729108810425
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.3577716247037495,
+              "BAK": 1.6253439053328178,
+              "OVRL": 1.2903426370379727
+            }
+          }
+        },
+        {
+          "id": "050c010y",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 16000,
+          "reference_wav_sha256": "c1ad025f0b8b40b6ab9c9a1d0c0355833eb5d50cc7cdb4c33042dcce8142a3ac",
+          "prediction_wav_sha256": "0fe1564dd1a0b67363b22e618a7ac7d7f0bd7a4208d9aa96aed25d11ac93f957",
+          "stoi": {
+            "status": "passed",
+            "result": 0.2003945356800509
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0347895622253418
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.446483217232132,
+              "BAK": 1.4343813886482402,
+              "OVRL": 1.108074336046583
+            }
+          }
+        }
+      ]
+    },
+    {
+      "score_blocks": 10,
+      "common_valid_ids": [
+        "050a0510",
+        "050c010y",
+        "050o020h",
+        "053c010e",
+        "053c010n",
+        "421o030d",
+        "421o030i",
+        "423o030x"
+      ],
+      "summary": [
+        {
+          "codec": "encodec",
+          "method": "greedy",
+          "n": 8,
+          "stoi": 0.14661144792667,
+          "pesq": 1.033870369195938,
+          "dnsmos_ovrl": 1.342207221926353
+        },
+        {
+          "codec": "encodec",
+          "method": "top8",
+          "n": 8,
+          "stoi": 0.14137174313983372,
+          "pesq": 1.0533829778432846,
+          "dnsmos_ovrl": 1.2600684383979113
+        },
+        {
+          "codec": "facodec",
+          "method": "greedy",
+          "n": 8,
+          "stoi": 0.15818218344575904,
+          "pesq": 1.069752275943756,
+          "dnsmos_ovrl": 1.958891685802885
+        },
+        {
+          "codec": "facodec",
+          "method": "top8",
+          "n": 8,
+          "stoi": 0.1157044991853279,
+          "pesq": 1.055078312754631,
+          "dnsmos_ovrl": 1.5811560241563234
+        }
+      ],
+      "rows": [
+        {
+          "id": "053c010e",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "e464d0dbe60438e098a36f31f1b1f2ac0ffd47d3c98aafa36ffa5434436d416e",
+          "prediction_wav_sha256": "cc23481fca8a844faca670194633a2791718ccca5cc870fc8eb76a98b7131d1f",
+          "stoi": {
+            "status": "passed",
+            "result": 0.23583196088588446
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0244414806365967
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.1813754114981236,
+              "BAK": 3.069246316457915,
+              "OVRL": 1.9018307832714023
+            }
+          }
+        },
+        {
+          "id": "053c010e",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "e464d0dbe60438e098a36f31f1b1f2ac0ffd47d3c98aafa36ffa5434436d416e",
+          "prediction_wav_sha256": "45dc5b6fd2dbc3f495aa6d68714c8b7a9f944687c2b2d0c991a67177868356ba",
+          "stoi": {
+            "status": "passed",
+            "result": 0.13918695268466963
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0578334331512451
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.990668916581094,
+              "BAK": 3.3441076071625386,
+              "OVRL": 1.7410418451936527
+            }
+          }
+        },
+        {
+          "id": "053c010e",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "e464d0dbe60438e098a36f31f1b1f2ac0ffd47d3c98aafa36ffa5434436d416e",
+          "prediction_wav_sha256": "ce230dbb9c31378cad10e43588cd2ed54f5e35a625c5e4dcc5d85e875e217357",
+          "stoi": {
+            "status": "passed",
+            "result": 0.20330083374312255
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.1084216833114624
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 3.0702068358261085,
+              "BAK": 4.009292115928289,
+              "OVRL": 2.695731479828343
+            }
+          }
+        },
+        {
+          "id": "053c010e",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "e464d0dbe60438e098a36f31f1b1f2ac0ffd47d3c98aafa36ffa5434436d416e",
+          "prediction_wav_sha256": "2d8572dbb8d6fde1fb5aff7616d95fa75da00309d12e1252ef337764e58400cc",
+          "stoi": {
+            "status": "passed",
+            "result": 0.1274779090183194
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0843244791030884
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.81163782895111,
+              "BAK": 3.2551982344756802,
+              "OVRL": 2.2449613029418636
+            }
+          }
+        },
+        {
+          "id": "050a0510",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "39636c692be545e2d9f9411876333b6723e26300649701f4d7a1fa016c76fcec",
+          "prediction_wav_sha256": "baeef41be21e5714f52cba8b73222428422f852534ed952c8cef4bfe79a67668",
+          "stoi": {
+            "status": "passed",
+            "result": 0.13454986360269072
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0417102575302124
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.1681782151182099,
+              "BAK": 1.1572041200627703,
+              "OVRL": 1.1150095112663265
+            }
+          }
+        },
+        {
+          "id": "050a0510",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "39636c692be545e2d9f9411876333b6723e26300649701f4d7a1fa016c76fcec",
+          "prediction_wav_sha256": "1e146099c85d84084366da6609530fc0563a8e0d17cf079b30348f6ef8920070",
+          "stoi": {
+            "status": "passed",
+            "result": 0.10265283641936529
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0318286418914795
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.1896143724286643,
+              "BAK": 1.1638211365128988,
+              "OVRL": 1.11299821441839
+            }
+          }
+        },
+        {
+          "id": "050a0510",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "39636c692be545e2d9f9411876333b6723e26300649701f4d7a1fa016c76fcec",
+          "prediction_wav_sha256": "811b6e37fe14f28f6374746d89b868ddc0172bffae60d8205646df945fc6f003",
+          "stoi": {
+            "status": "passed",
+            "result": 0.04952335167593656
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0547469854354858
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.5769205080160362,
+              "BAK": 2.1543426191333497,
+              "OVRL": 1.8967056322496765
+            }
+          }
+        },
+        {
+          "id": "050a0510",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "39636c692be545e2d9f9411876333b6723e26300649701f4d7a1fa016c76fcec",
+          "prediction_wav_sha256": "b2c69ecdc82fcdb0c3701d5664d9190c4eedb350f632f3a2e8e41ef084708653",
+          "stoi": {
+            "status": "passed",
+            "result": -0.013321767260559829
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.1183090209960938
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.2890024532853963,
+              "BAK": 1.2408026853060197,
+              "OVRL": 1.2323305072000759
+            }
+          }
+        },
+        {
+          "id": "050o020h",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "bd088f2b6b12aad342e503d702071a431e0407bb35d819ad178e416844e2bb93",
+          "prediction_wav_sha256": "0b39a529055dbb1579b232f3f0cb34e2bb4e40990538bae0dc58248849496b27",
+          "stoi": {
+            "status": "passed",
+            "result": 0.14413968274187192
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0317168235778809
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.1923327549745435,
+              "BAK": 1.1538942001901236,
+              "OVRL": 1.0934832097713083
+            }
+          }
+        },
+        {
+          "id": "050o020h",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "bd088f2b6b12aad342e503d702071a431e0407bb35d819ad178e416844e2bb93",
+          "prediction_wav_sha256": "aef88dfb2446ab4fba28775b7622912eadea4fa3933c0de8badd9b4843817f2b",
+          "stoi": {
+            "status": "passed",
+            "result": 0.17559884832833622
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0601271390914917
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.1554281093833738,
+              "BAK": 1.2257093827184937,
+              "OVRL": 1.1472689808049408
+            }
+          }
+        },
+        {
+          "id": "050o020h",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "bd088f2b6b12aad342e503d702071a431e0407bb35d819ad178e416844e2bb93",
+          "prediction_wav_sha256": "5fa1dd6204f5509a02e486dffabe13f13ac5f51f67e7784508049422da2d9cf4",
+          "stoi": {
+            "status": "passed",
+            "result": 0.09606933925518572
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0254515409469604
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.221396680049878,
+              "BAK": 1.356479705237296,
+              "OVRL": 1.1837536377728926
+            }
+          }
+        },
+        {
+          "id": "050o020h",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "bd088f2b6b12aad342e503d702071a431e0407bb35d819ad178e416844e2bb93",
+          "prediction_wav_sha256": "d2240fc09beaa048a175b9a73847cefdb9e7da93d7eb387c0337d5c91bbe9728",
+          "stoi": {
+            "status": "passed",
+            "result": 0.12286439331372558
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0257107019424438
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.2022831397545133,
+              "BAK": 1.1642644483219788,
+              "OVRL": 1.1000712748939807
+            }
+          }
+        },
+        {
+          "id": "421o030d",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "0f0edb7d5d51443f875129914cd803c36fd53b4ccdc4540f247130394be07693",
+          "prediction_wav_sha256": "6af32c4ac323bcee15b07d57a4f6f064b2215d9657212de27eadd887c41bf016",
+          "stoi": {
+            "status": "passed",
+            "result": 0.2307477173480542
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.037198781967163
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.518809558573234,
+              "BAK": 1.9192851320484172,
+              "OVRL": 1.2580020676220383
+            }
+          }
+        },
+        {
+          "id": "421o030d",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "0f0edb7d5d51443f875129914cd803c36fd53b4ccdc4540f247130394be07693",
+          "prediction_wav_sha256": "31abfb4d6024dd14e235a6c36f67a4c7d12e42d12ea349174ef0e5864bd607f1",
+          "stoi": {
+            "status": "passed",
+            "result": 0.1703414347070049
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0249626636505127
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.0796989739611746,
+              "BAK": 2.0801972082497597,
+              "OVRL": 1.1154790769724579
+            }
+          }
+        },
+        {
+          "id": "421o030d",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "0f0edb7d5d51443f875129914cd803c36fd53b4ccdc4540f247130394be07693",
+          "prediction_wav_sha256": "627919864dc46b0dc44e4a528a7e19d2a48bbc2e543684c607d0b6748d767c96",
+          "stoi": {
+            "status": "passed",
+            "result": 0.2432873005997826
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0301322937011719
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 3.145311657715161,
+              "BAK": 3.70131668625932,
+              "OVRL": 2.6906879427833617
+            }
+          }
+        },
+        {
+          "id": "421o030d",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "0f0edb7d5d51443f875129914cd803c36fd53b4ccdc4540f247130394be07693",
+          "prediction_wav_sha256": "f244be101c00111b81249c985a36df7e92c6b70ff05f4da4bea4e91305d2c273",
+          "stoi": {
+            "status": "passed",
+            "result": 0.23274216153538438
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0589423179626465
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.69685974862643,
+              "BAK": 3.0445963669122245,
+              "OVRL": 1.9546056698163905
+            }
+          }
+        },
+        {
+          "id": "421o030i",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "c94b2b1b5a201ca85fbdcd0fe74ffcb0fa7ed45e4272f81e5dbb9ab7909fb4e6",
+          "prediction_wav_sha256": "b6d65eafa7b2243783d16e0033972fb8625633b314c7abdd194475aaff96392e",
+          "stoi": {
+            "status": "passed",
+            "result": 0.0527235412362147
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.025504231452942
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.3483688717208104,
+              "BAK": 2.7192442972229016,
+              "OVRL": 1.3737969822571676
+            }
+          }
+        },
+        {
+          "id": "421o030i",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "c94b2b1b5a201ca85fbdcd0fe74ffcb0fa7ed45e4272f81e5dbb9ab7909fb4e6",
+          "prediction_wav_sha256": "41d127f260c6e19c07e942e6eb759804534a4654448a95c1ad439f2c2bfb77b8",
+          "stoi": {
+            "status": "passed",
+            "result": 0.11132384026524493
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.020261526107788
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 0.9554141879540672,
+              "BAK": 1.2831914074317678,
+              "OVRL": 1.0478332917571054
+            }
+          }
+        },
+        {
+          "id": "421o030i",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "c94b2b1b5a201ca85fbdcd0fe74ffcb0fa7ed45e4272f81e5dbb9ab7909fb4e6",
+          "prediction_wav_sha256": "9583696975a5d31b50d033c6f4d7fc1bc3f7df859f1f1edd6ecca2a08a758b58",
+          "stoi": {
+            "status": "passed",
+            "result": 0.12938770907453168
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0584897994995117
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.4332090677601736,
+              "BAK": 2.757987662278734,
+              "OVRL": 1.9296097112717239
+            }
+          }
+        },
+        {
+          "id": "421o030i",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "c94b2b1b5a201ca85fbdcd0fe74ffcb0fa7ed45e4272f81e5dbb9ab7909fb4e6",
+          "prediction_wav_sha256": "607585719798efae6a44ee544e1dee8b59ae798edb6c2ea8da7062f862985c64",
+          "stoi": {
+            "status": "passed",
+            "result": 0.0493714795737802
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0197134017944336
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.9991997060194158,
+              "BAK": 2.076467166613746,
+              "OVRL": 1.63969216471905
+            }
+          }
+        },
+        {
+          "id": "423o030x",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "d4920e504cdbde131f8c943a8e76d6d09b79b5a1f1cfe3f4d1e1d3a4ef5360d0",
+          "prediction_wav_sha256": "290dad6b1655d4d9a39341283c32515cb40a72535eead82b367a3b5c9ddfb432",
+          "stoi": {
+            "status": "passed",
+            "result": 0.17343743018648158
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0335928201675415
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.2717767772974236,
+              "BAK": 1.292540400399021,
+              "OVRL": 1.1134768858244772
+            }
+          }
+        },
+        {
+          "id": "423o030x",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "d4920e504cdbde131f8c943a8e76d6d09b79b5a1f1cfe3f4d1e1d3a4ef5360d0",
+          "prediction_wav_sha256": "35256949954eba6fe0811f6c2dc4ceb8edbb5237eb65228a02a0f4ca7a2d32fa",
+          "stoi": {
+            "status": "passed",
+            "result": 0.2378834906889899
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0541322231292725
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.0590876336005128,
+              "BAK": 1.938933678220368,
+              "OVRL": 1.1061841180469218
+            }
+          }
+        },
+        {
+          "id": "423o030x",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "d4920e504cdbde131f8c943a8e76d6d09b79b5a1f1cfe3f4d1e1d3a4ef5360d0",
+          "prediction_wav_sha256": "1fccec84d40dc45738574930887d2b8c0edcb3978531b060bccef3064dda2e39",
+          "stoi": {
+            "status": "passed",
+            "result": 0.20597630207936296
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.1054821014404297
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.3104868798132745,
+              "BAK": 1.2717771674143186,
+              "OVRL": 1.1205939313995603
+            }
+          }
+        },
+        {
+          "id": "423o030x",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "d4920e504cdbde131f8c943a8e76d6d09b79b5a1f1cfe3f4d1e1d3a4ef5360d0",
+          "prediction_wav_sha256": "677e99153648fd231a6c7b914b3072f05d5afae8ad55714cffefd56a9d0f77b7",
+          "stoi": {
+            "status": "passed",
+            "result": 0.05031305072054673
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0728033781051636
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.6995964847435572,
+              "BAK": 1.5055444070426356,
+              "OVRL": 1.2977666735018496
+            }
+          }
+        },
+        {
+          "id": "053c010n",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "db0e5d5f65fc8610f16ae9f068e038a432c8c9246373e4c492f6c023dce6d3d1",
+          "prediction_wav_sha256": "aefe93f818201a5a9e0ec252379ec78989092126517d50d693bf956513d1452e",
+          "stoi": {
+            "status": "passed",
+            "result": 0.07918897501261978
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0219334363937378
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.052196024393128,
+              "BAK": 3.198651108439164,
+              "OVRL": 1.7787069910463935
+            }
+          }
+        },
+        {
+          "id": "053c010n",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "db0e5d5f65fc8610f16ae9f068e038a432c8c9246373e4c492f6c023dce6d3d1",
+          "prediction_wav_sha256": "b1485bb6244c77871df2c255c2a48b2fe70c5964132967d67c74fecc7c6cb43f",
+          "stoi": {
+            "status": "passed",
+            "result": 0.08698978012741058
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.150407075881958
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.6877012324743652,
+              "BAK": 3.615640755124933,
+              "OVRL": 1.487738403489843
+            }
+          }
+        },
+        {
+          "id": "053c010n",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "db0e5d5f65fc8610f16ae9f068e038a432c8c9246373e4c492f6c023dce6d3d1",
+          "prediction_wav_sha256": "6ef3155173cff848721cf0ce2e106af3678e3734e1b2e8daa08cebad66f167d1",
+          "stoi": {
+            "status": "passed",
+            "result": 0.21137286880517214
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0254327058792114
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.690109580306065,
+              "BAK": 3.9787112305955237,
+              "OVRL": 2.1406066518588553
+            }
+          }
+        },
+        {
+          "id": "053c010n",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "db0e5d5f65fc8610f16ae9f068e038a432c8c9246373e4c492f6c023dce6d3d1",
+          "prediction_wav_sha256": "e9ae6df873ceb534f14c9b454e3bd0053f7bc1c264f1d6ae4532471f55486b80",
+          "stoi": {
+            "status": "passed",
+            "result": 0.17760318418767457
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.032653570175171
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.966668851043937,
+              "BAK": 3.800769400919635,
+              "OVRL": 1.6800234358277653
+            }
+          }
+        },
+        {
+          "id": "050c010y",
+          "codec": "encodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "c1ad025f0b8b40b6ab9c9a1d0c0355833eb5d50cc7cdb4c33042dcce8142a3ac",
+          "prediction_wav_sha256": "6a3b75853984bade93faf5e17d9d7c18d202d1e5410680d7fda48384a39ef81f",
+          "stoi": {
+            "status": "passed",
+            "result": 0.12227241239954255
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0548651218414307
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.2110125471418454,
+              "BAK": 1.1215851356972377,
+              "OVRL": 1.1033513443517093
+            }
+          }
+        },
+        {
+          "id": "050c010y",
+          "codec": "encodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "c1ad025f0b8b40b6ab9c9a1d0c0355833eb5d50cc7cdb4c33042dcce8142a3ac",
+          "prediction_wav_sha256": "0637caec5958e63382c27b613f501e4d6338f6cf82e57fb8465e11ddf6ba1af1",
+          "stoi": {
+            "status": "passed",
+            "result": 0.10699676189764822
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0275111198425293
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 1.5948632702440713,
+              "BAK": 1.586870715935621,
+              "OVRL": 1.3220035764999782
+            }
+          }
+        },
+        {
+          "id": "050c010y",
+          "codec": "facodec",
+          "method": "greedy",
+          "samples": 32000,
+          "reference_wav_sha256": "c1ad025f0b8b40b6ab9c9a1d0c0355833eb5d50cc7cdb4c33042dcce8142a3ac",
+          "prediction_wav_sha256": "20fb896c8492fae6f5e736a7aeb493ab314aac8357be7a85286e29d65874488f",
+          "stoi": {
+            "status": "passed",
+            "result": 0.1265397623329782
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.1498610973358154
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.3676041239579355,
+              "BAK": 2.304936012967258,
+              "OVRL": 2.013444499258667
+            }
+          }
+        },
+        {
+          "id": "050c010y",
+          "codec": "facodec",
+          "method": "top8",
+          "samples": 32000,
+          "reference_wav_sha256": "c1ad025f0b8b40b6ab9c9a1d0c0355833eb5d50cc7cdb4c33042dcce8142a3ac",
+          "prediction_wav_sha256": "0fe1564dd1a0b67363b22e618a7ac7d7f0bd7a4208d9aa96aed25d11ac93f957",
+          "stoi": {
+            "status": "passed",
+            "result": 0.1785855823937521
+          },
+          "pesq": {
+            "status": "passed",
+            "result": 1.0281696319580078
+          },
+          "dnsmos": {
+            "status": "passed",
+            "result": {
+              "SIG": 2.2110874887871157,
+              "BAK": 2.2564328443898627,
+              "OVRL": 1.4997971643496115
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "render_times_seconds": {
+    "encodec": [
+      1.5877010000040173,
+      0.2953837000022759,
+      0.2899602000034065,
+      0.2924261000007391,
+      0.3081309000044712,
+      0.32780239999556215,
+      0.33688689999689814,
+      0.30416390000027604
+    ],
+    "facodec": [
+      1.194955699997081,
+      0.7272345000019413,
+      0.7090626999997767,
+      0.721430199999304,
+      0.7457423999949242,
+      0.7320337999990443,
+      0.7573077999986708,
+      0.7289394999970682
+    ]
+  },
+  "checkpoints": {
+    "encodec": {
+      "step": 6388,
+      "sha256": "f867f4bc8c94b2c1501d605dfa5912102637c7bf61f46be342e89ef32551f89c",
+      "path": "encodec\\step-6388.pt"
+    },
+    "facodec": {
+      "step": 6388,
+      "sha256": "173d4a6a6ad4b3f6ad8bf04955dadfa6eaf2cf409e785f7aae35489155d39880",
+      "path": "facodec\\step-6388.pt"
+    }
+  },
+  "execution": {
+    "model_device": "cuda",
+    "codec_device": "cuda",
+    "torch": "2.6.0+cu124"
+  },
+  "expected_rows_per_window": 32
+}

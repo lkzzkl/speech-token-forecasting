@@ -1,0 +1,16 @@
+{
+  "encodec": {
+    "seconds": 0.21233270000084303,
+    "clips": 64,
+    "clips_per_second": 301.4137718766158,
+    "cpu_peak_working_set_mib": 1209.60546875,
+    "cuda_peak_allocated_mib": 239.38232421875
+  },
+  "facodec": {
+    "seconds": 0.7327847999986261,
+    "clips": 64,
+    "clips_per_second": 87.33805613888278,
+    "cpu_peak_working_set_mib": 2046.92578125,
+    "cuda_peak_allocated_mib": 595.830078125
+  }
+}

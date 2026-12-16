@@ -1,0 +1,32 @@
+{
+  "encodec": {
+    "run_sha256": "fc9c484fec93cc2ce32e6a370011a6e8f168258493eab3bb1ce81c9e766fabb3",
+    "completed_steps": 6388,
+    "mean_first_96_train_ce": 5.819272950291634,
+    "mean_last_96_train_ce": 4.427674430112044,
+    "checkpoints_verified": [
+      1597,
+      3194,
+      4791,
+      6388
+    ],
+    "resumed_from_step": 1597,
+    "maximum_cuda_training_allocated_mib": 95.072265625,
+    "selected_validation_suffix_ce": 4.606914967298508
+  },
+  "facodec": {
+    "run_sha256": "fc9c484fec93cc2ce32e6a370011a6e8f168258493eab3bb1ce81c9e766fabb3",
+    "completed_steps": 6388,
+    "mean_first_96_train_ce": 6.7966871211926145,
+    "mean_last_96_train_ce": 5.791882500052452,
+    "checkpoints_verified": [
+      1597,
+      3194,
+      4791,
+      6388
+    ],
+    "resumed_from_step": 1597,
+    "maximum_cuda_training_allocated_mib": 81.1806640625,
+    "selected_validation_suffix_ce": 5.883269528547923
+  }
+}

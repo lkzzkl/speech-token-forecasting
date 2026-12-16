@@ -1,0 +1,21 @@
+{
+  "seed": 5122,
+  "torch_threads": 4,
+  "sample_rate": 16000,
+  "context_ms": 1000,
+  "prediction_ms": 200,
+  "score_blocks": 10,
+  "width": 96,
+  "heads": 4,
+  "layers": 2,
+  "learning_rate": 0.003,
+  "max_steps": 300,
+  "target_loss": 0.15,
+  "target_accuracy": 0.99,
+  "training_crop_ms": [1200, 1000],
+  "validation_ids": ["050a0501", "050a0502"],
+  "codebook_order": {
+    "encodec": ["rvq_0", "rvq_1", "rvq_2", "rvq_3", "rvq_4", "rvq_5", "rvq_6", "rvq_7"],
+    "facodec": ["prosody_0", "content_0", "content_1", "residual_0", "residual_1", "residual_2"]
+  }
+}

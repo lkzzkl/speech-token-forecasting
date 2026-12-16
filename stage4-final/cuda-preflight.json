@@ -1,0 +1,1 @@
+{"torch": "2.6.0+cu124", "torchaudio": "2.6.0+cu124", "cuda": "12.4", "cudnn": 90100, "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU", "cuda_tensor": "cuda:0", "matrix_loss": 8374960.0, "gpu_gradient_norm": 1023.1666259765625}

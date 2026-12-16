@@ -1,0 +1,28 @@
+{
+  "protocol_sha256": "d2cfaa504b4e828c91c5640597137db6698c2d40b041c0404cda0fdffd920a8e",
+  "no_pcm_overlap_with_training": true,
+  "rendering": {
+    "encodec": {
+      "utterances": 223,
+      "verified_wavs": 892,
+      "total_render_seconds": 50.55036750002182,
+      "peak_render_cuda_allocated_mib": 291.46630859375,
+      "all_reference_pcm_matches_source": true
+    },
+    "facodec": {
+      "utterances": 223,
+      "verified_wavs": 892,
+      "total_render_seconds": 220.2980226001091,
+      "peak_render_cuda_allocated_mib": 917.4736328125,
+      "all_reference_pcm_matches_source": true
+    }
+  },
+  "scoring": {
+    "score_file": "test-scores.json",
+    "score_sha256": "79addbaea206adbdbb65ec2c879698f413c661d67068f43fc01d1e64eb9744f5",
+    "common_valid_utterances": 223,
+    "valid_score_rows": 1338,
+    "valid_metric_calls": 4014,
+    "cpu_scoring_workers": 6
+  }
+}
